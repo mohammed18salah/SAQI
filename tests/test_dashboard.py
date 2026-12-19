@@ -6,6 +6,7 @@ import json
 import os
 import time
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import urlopen
 
 from saqi.config import ROOT
@@ -27,12 +28,18 @@ def check_dashboard(url, browser, output):
 
     def until(test, description, timeout=32):
         deadline = time.monotonic() + timeout
+        state = None
         while time.monotonic() < deadline:
-            state = snap()
-            if test(state):
-                return state
+            try:
+                state = snap()
+            except HTTPError as error:
+                if error.code != 503:
+                    raise
+            else:
+                if test(state):
+                    return state
             time.sleep(.15)
-        raise AssertionError(f"{description}: {state['cleaner']}")
+        raise AssertionError(f"{description}: {state['cleaner'] if state else 'no snapshot'}")
 
     def click(selector):
         page.locator(selector).click(timeout=10000)
