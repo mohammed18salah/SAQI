@@ -1,0 +1,6 @@
+Webots version: R2025a
+INFO: saqi_controller: Starting controller: python.exe -u saqi_controller.py
+SAQI Webots controller | Python 3.13.1 | 20261219T124404Z-webots-lab-limited-manual-68eeaa15
+INFO: saqi_controller: Terminating.
+Warning: QIODevice::read (QFile, "C:\Program Files\Webots\resources\"): device not open
+Warning: QFont::fromString: Invalid description '(empty)'

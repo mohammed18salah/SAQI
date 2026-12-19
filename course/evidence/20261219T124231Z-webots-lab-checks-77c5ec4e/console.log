@@ -1,0 +1,102 @@
+Webots version: R2025a
+Warning: QIODevice::read (QFile, "C:\Program Files\Webots\resources\"): device not open
+Warning: QFont::fromString: Invalid description '(empty)'
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0,INFO: saqi_controller: Starting controller: python.exe -u saqi_controller.py
+ 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+OpenGL error: GL_INVALID_VALUE
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+OpenGL error: GL_INVALID_VALUE
+SAQI Webots controller | Python 3.13.1 | 20261219T124231Z-webots-lab-checks-77c5ec4e
+INFO: saqi_controller: Terminating.
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)
+Warning: setGeometry: Unable to set geometry 1x14287234+0+0 (frame: 1x14287234+0+0) on WbView3D/"View3D" on "\\.\DISPLAY1". Resulting geometry: 1x32767+0+0 (frame: 1x32767+0+0) margins: 0, 0, 0, 0)

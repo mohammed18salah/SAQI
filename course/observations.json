@@ -1,0 +1,660 @@
+{
+  "comparison": [
+    {
+      "runId": "20261219T124339Z-webots-lab-mixed-auto-7574b939",
+      "policy": "automatic",
+      "condition": "mixed",
+      "durationS": 60.0,
+      "plots": {
+        "A": {
+          "deliveredL": 333.8740869565008,
+          "targetL": 350,
+          "deficitL": 16.125913043499224,
+          "endMoisturePct": 62.67552000000268
+        },
+        "B": {
+          "deliveredL": 251.82575342468832,
+          "targetL": 310,
+          "deficitL": 58.174246575311685,
+          "endMoisturePct": 64.8665600000011
+        },
+        "C": {
+          "deliveredL": 0.0,
+          "targetL": 270,
+          "deficitL": 270.0,
+          "endMoisturePct": 44.340000000001005
+        },
+        "D": {
+          "deliveredL": 0.0,
+          "targetL": 230,
+          "deficitL": 230.0,
+          "endMoisturePct": 76.97999999999065
+        }
+      },
+      "water": {
+        "state": "normal",
+        "storageL": 504.30015961883083,
+        "headM": 0.3908326237045939,
+        "capacityL": 800,
+        "limitLps": 24,
+        "warnL": 150,
+        "cutoffL": 82,
+        "recoverL": 220,
+        "inflowLps": 9,
+        "availableLps": 19.055081078955247,
+        "initialL": 550,
+        "inletL": 540.0000000000146,
+        "deliveredL": 585.6998403811891,
+        "returnedL": 0.0,
+        "overrideNetL": 0.0,
+        "balanceErrorL": -5.4001247917767614e-12
+      },
+      "power": {
+        "batteryWh": 58.842844444449966,
+        "capacityWh": 80,
+        "sunRatio": 0.72,
+        "solarW": 72.0,
+        "loadW": 14,
+        "initialWh": 58,
+        "generatedWh": 1.199999999999962,
+        "servedLoadWh": 0.35715555555554346,
+        "curtailedWh": 0.0,
+        "unservedLoadWh": 0.0,
+        "overrideNetWh": 0.0,
+        "balanceErrorWh": -5.5493387662863825e-12,
+        "reserveWh": 8,
+        "restartWh": 13,
+        "lowPower": false
+      },
+      "approvalDelayS": 4.0,
+      "alarmToClearS": 18.752,
+      "approvalToClearS": 14.752,
+      "alarmToDisposalS": 17.472,
+      "verificationOutcome": "cleared",
+      "alarmToOutcomeS": 18.752,
+      "cleaningCount": 1,
+      "manualReissueTick": null
+    },
+    {
+      "runId": "20261219T124347Z-webots-lab-mixed-manual-e030222f",
+      "policy": "manual",
+      "condition": "mixed",
+      "durationS": 60.0,
+      "plots": {
+        "A": {
+          "deliveredL": 335.58706086953197,
+          "targetL": 350,
+          "deficitL": 14.412939130468033,
+          "endMoisturePct": 62.87251200000105
+        },
+        "B": {
+          "deliveredL": 227.69131596660586,
+          "targetL": 310,
+          "deficitL": 82.30868403339414,
+          "endMoisturePct": 61.34293213111886
+        },
+        "C": {
+          "deliveredL": 80.01031578947168,
+          "targetL": 270,
+          "deficitL": 189.9896842105283,
+          "endMoisturePct": 56.50156800000076
+        },
+        "D": {
+          "deliveredL": 0.0,
+          "targetL": 230,
+          "deficitL": 230.0,
+          "endMoisturePct": 76.97999999999065
+        }
+      },
+      "water": {
+        "state": "normal",
+        "storageL": 446.7113073744112,
+        "headM": 0.34634582591690904,
+        "capacityL": 800,
+        "limitLps": 24,
+        "warnL": 150,
+        "cutoffL": 82,
+        "recoverL": 220,
+        "inflowLps": 9,
+        "availableLps": 17.93784950106355,
+        "initialL": 550,
+        "inletL": 540.0000000000146,
+        "deliveredL": 643.2886926256095,
+        "returnedL": 0.0,
+        "overrideNetL": 0.0,
+        "balanceErrorL": -6.195932655828074e-12
+      },
+      "power": {
+        "batteryWh": 58.848266666672224,
+        "capacityWh": 80,
+        "sunRatio": 0.72,
+        "solarW": 72.0,
+        "loadW": 14,
+        "initialWh": 58,
+        "generatedWh": 1.199999999999962,
+        "servedLoadWh": 0.35173333333332135,
+        "curtailedWh": 0.0,
+        "unservedLoadWh": 0.0,
+        "overrideNetWh": 0.0,
+        "balanceErrorWh": -5.5848659030743875e-12,
+        "reserveWh": 8,
+        "restartWh": 13,
+        "lowPower": false
+      },
+      "approvalDelayS": 4.0,
+      "alarmToClearS": 18.752,
+      "approvalToClearS": 14.752,
+      "alarmToDisposalS": 17.472,
+      "verificationOutcome": "cleared",
+      "alarmToOutcomeS": 18.752,
+      "cleaningCount": 1,
+      "manualReissueTick": 888
+    },
+    {
+      "runId": "20261219T124355Z-webots-lab-limited-auto-97461a49",
+      "policy": "automatic",
+      "condition": "limited",
+      "durationS": 60.0,
+      "plots": {
+        "A": {
+          "deliveredL": 259.5780048675411,
+          "targetL": 350,
+          "deficitL": 90.4219951324589,
+          "endMoisturePct": 51.13147055977154
+        },
+        "B": {
+          "deliveredL": 40.38694989938437,
+          "targetL": 310,
+          "deficitL": 269.6130501006156,
+          "endMoisturePct": 32.99649468530486
+        },
+        "C": {
+          "deliveredL": 183.57328254073545,
+          "targetL": 270,
+          "deficitL": 86.42671745926455,
+          "endMoisturePct": 52.24313894619282
+        },
+        "D": {
+          "deliveredL": 0.0,
+          "targetL": 230,
+          "deficitL": 230.0,
+          "endMoisturePct": 34.980000000003976
+        }
+      },
+      "water": {
+        "state": "cutoff",
+        "storageL": 166.4617626923421,
+        "headM": 0.12900786608656512,
+        "capacityL": 800,
+        "limitLps": 24,
+        "warnL": 150,
+        "cutoffL": 82,
+        "recoverL": 220,
+        "inflowLps": 5,
+        "availableLps": 0.0,
+        "initialL": 350,
+        "inletL": 300.0000000000021,
+        "deliveredL": 483.5382373076609,
+        "returnedL": 0.0,
+        "overrideNetL": 0.0,
+        "balanceErrorL": -9.379164112033322e-13
+      },
+      "power": {
+        "batteryWh": 29.108000000000747,
+        "capacityWh": 80,
+        "sunRatio": 0.28,
+        "solarW": 28.000000000000004,
+        "loadW": 14,
+        "initialWh": 29,
+        "generatedWh": 0.46666666666668283,
+        "servedLoadWh": 0.35866666666665303,
+        "curtailedWh": 0.0,
+        "unservedLoadWh": 0.0,
+        "overrideNetWh": 0.0,
+        "balanceErrorWh": -7.176481631177012e-13,
+        "reserveWh": 8,
+        "restartWh": 13,
+        "lowPower": false
+      },
+      "approvalDelayS": 4.0,
+      "alarmToClearS": null,
+      "approvalToClearS": null,
+      "alarmToDisposalS": 17.472,
+      "verificationOutcome": "insufficient_head",
+      "alarmToOutcomeS": 22.496000000000002,
+      "cleaningCount": 1,
+      "manualReissueTick": null
+    },
+    {
+      "runId": "20261219T124404Z-webots-lab-limited-manual-68eeaa15",
+      "policy": "manual",
+      "condition": "limited",
+      "durationS": 60.0,
+      "plots": {
+        "A": {
+          "deliveredL": 231.75544694654525,
+          "targetL": 350,
+          "deficitL": 118.24455305345475,
+          "endMoisturePct": 47.93187639885649
+        },
+        "B": {
+          "deliveredL": 29.529719498074126,
+          "targetL": 310,
+          "deficitL": 280.47028050192586,
+          "endMoisturePct": 31.411339046718165
+        },
+        "C": {
+          "deliveredL": 185.40435755723584,
+          "targetL": 270,
+          "deficitL": 84.59564244276416,
+          "endMoisturePct": 52.52146234870099
+        },
+        "D": {
+          "deliveredL": 106.75917241378019,
+          "targetL": 230,
+          "deficitL": 123.24082758621981,
+          "endMoisturePct": 53.55609600000173
+        }
+      },
+      "water": {
+        "state": "warning",
+        "storageL": 96.55130358436752,
+        "headM": 0.07496694747488894,
+        "capacityL": 800,
+        "limitLps": 24,
+        "warnL": 150,
+        "cutoffL": 82,
+        "recoverL": 220,
+        "inflowLps": 5,
+        "availableLps": 8.345460592010488,
+        "initialL": 350,
+        "inletL": 300.0000000000021,
+        "deliveredL": 553.4486964156354,
+        "returnedL": 0.0,
+        "overrideNetL": 0.0,
+        "balanceErrorL": -8.384404281969182e-13
+      },
+      "power": {
+        "batteryWh": 29.113688888889673,
+        "capacityWh": 80,
+        "sunRatio": 0.28,
+        "solarW": 28.000000000000004,
+        "loadW": 14,
+        "initialWh": 29,
+        "generatedWh": 0.46666666666668283,
+        "servedLoadWh": 0.3529777777777649,
+        "curtailedWh": 0.0,
+        "unservedLoadWh": 0.0,
+        "overrideNetWh": 0.0,
+        "balanceErrorWh": -7.531752999057062e-13,
+        "reserveWh": 8,
+        "restartWh": 13,
+        "lowPower": false
+      },
+      "approvalDelayS": 4.0,
+      "alarmToClearS": null,
+      "approvalToClearS": null,
+      "alarmToDisposalS": 17.472,
+      "verificationOutcome": "insufficient_head",
+      "alarmToOutcomeS": 22.496000000000002,
+      "cleaningCount": 1,
+      "manualReissueTick": null
+    }
+  ],
+  "checks": {
+    "case": "checks",
+    "engine": "webots",
+    "runId": "20261219T124231Z-webots-lab-checks-77c5ec4e",
+    "status": "PASS",
+    "results": {
+      "hysteresis": [
+        {
+          "tick": 8,
+          "timeS": 0.256,
+          "gateM": 0.05723731812637739,
+          "moisturePct": 25.008886710134263,
+          "demand": true,
+          "requestedLps": 11.465582078647593,
+          "deliveredLps": 1.097423359430842,
+          "headM": 0.4279822247918873,
+          "availableLps": 19.940142745474077
+        },
+        {
+          "tick": 24,
+          "timeS": 0.768,
+          "gateM": 0.33743604106824965,
+          "moisturePct": 48.226292408436485,
+          "demand": true,
+          "requestedLps": 11.494190294073794,
+          "deliveredLps": 6.485876368089233,
+          "headM": 0.4301206391522565,
+          "availableLps": 19.9898961636066
+        },
+        {
+          "tick": 63,
+          "timeS": 2.016,
+          "gateM": 0.001600320241629427,
+          "moisturePct": 77.98502400000012,
+          "demand": false,
+          "requestedLps": 0.0,
+          "deliveredLps": 0.0,
+          "headM": 0.43866458941832825,
+          "availableLps": 20.187460316747458
+        },
+        {
+          "tick": 79,
+          "timeS": 2.528,
+          "gateM": -0.0002558845944095056,
+          "moisturePct": 47.99385600000005,
+          "demand": false,
+          "requestedLps": 0.0,
+          "deliveredLps": 0.0,
+          "headM": 0.4422357894183284,
+          "availableLps": 20.26946753223314
+        },
+        {
+          "tick": 87,
+          "timeS": 2.7840000000000003,
+          "gateM": 0.05750549202549249,
+          "moisturePct": 48.00300915739632,
+          "demand": true,
+          "requestedLps": 11.677732277093511,
+          "deliveredLps": 1.1229661209636075,
+          "headM": 0.4439668520478493,
+          "availableLps": 14.385612225405053
+        }
+      ],
+      "allocation": {
+        "normalized": {
+          "A": 0.6363636363636364,
+          "C": 0.36363636363636365
+        },
+        "weighted": {
+          "A": {
+            "tick": 162,
+            "timeS": 5.184,
+            "gateM": 0.4687525675610834,
+            "moisturePct": 50.16274468259351,
+            "demand": true,
+            "requestedLps": 9.096342219989571,
+            "deliveredLps": 9.095657042284104,
+            "headM": 0.4383456678605341,
+            "availableLps": 14.294252059983613
+          },
+          "C": {
+            "tick": 162,
+            "timeS": 5.184,
+            "gateM": 0.33481317242623165,
+            "moisturePct": 25.53066350865243,
+            "demand": true,
+            "requestedLps": 5.1979098399940415,
+            "deliveredLps": 5.1973616792723725,
+            "headM": 0.4383456678605341,
+            "availableLps": 14.294252059983613
+          }
+        },
+        "transferredC": {
+          "tick": 195,
+          "timeS": 6.24,
+          "gateM": 0.5665689520678844,
+          "moisturePct": 26.742363570915415,
+          "demand": true,
+          "requestedLps": 8.7882775727306,
+          "deliveredLps": 8.7882775727306,
+          "headM": 0.4393374479889001,
+          "availableLps": 14.3104136720709
+        },
+        "cappedC": {
+          "tick": 236,
+          "timeS": 7.5520000000000005,
+          "gateM": 0.12897774022639452,
+          "moisturePct": 27.1298300826048,
+          "demand": true,
+          "requestedLps": 2.0361747327035125,
+          "deliveredLps": 2.0201631979244765,
+          "headM": 0.44627164515662093,
+          "availableLps": 14.42290435664988
+        },
+        "manualC": {
+          "tick": 248,
+          "timeS": 7.936,
+          "gateM": 0.09222613820007097,
+          "moisturePct": 27.21352664359623,
+          "demand": true,
+          "requestedLps": 1.4288566053013865,
+          "deliveredLps": 1.4481090851495595,
+          "headM": 0.44848757903851655,
+          "availableLps": 14.458668029835456
+        },
+        "allWetLps": 0
+      },
+      "water": {
+        "cutoff": {
+          "state": "cutoff",
+          "storageL": 81.87756905211651,
+          "headM": 0.0634551160153903,
+          "capacityL": 800,
+          "limitLps": 17,
+          "warnL": 150,
+          "cutoffL": 82,
+          "recoverL": 220,
+          "inflowLps": 0,
+          "availableLps": 0.0,
+          "initialL": 550,
+          "inletL": 85.08799999999933,
+          "deliveredL": 78.89912006633135,
+          "returnedL": 0.0,
+          "overrideNetL": -474.3113108815563,
+          "balanceErrorL": -4.902744876744691e-12
+        },
+        "restart": {
+          "state": "normal",
+          "storageL": 219.9758714867818,
+          "headM": 0.17049378759720132,
+          "capacityL": 800,
+          "limitLps": 17,
+          "warnL": 150,
+          "cutoffL": 82,
+          "recoverL": 220,
+          "inflowLps": 0,
+          "availableLps": 8.914712795076207,
+          "initialL": 550,
+          "inletL": 85.08799999999933,
+          "deliveredL": 78.92324857954955,
+          "returnedL": 0.0,
+          "overrideNetL": -336.18887993367287,
+          "balanceErrorL": -4.945377440890297e-12
+        },
+        "overflow": {
+          "state": "normal",
+          "storageL": 800.0,
+          "headM": 0.62,
+          "capacityL": 800,
+          "limitLps": 17,
+          "warnL": 150,
+          "cutoffL": 82,
+          "recoverL": 220,
+          "inflowLps": 14,
+          "availableLps": 17.0,
+          "initialL": 550,
+          "inletL": 112.86399999999891,
+          "deliveredL": 78.92324857954955,
+          "returnedL": 27.775999999998703,
+          "overrideNetL": 243.83524857954535,
+          "balanceErrorL": -3.979039320256561e-12
+        }
+      },
+      "cleaning": {
+        "approvedB": {
+          "scriptedApprovalS": 3.008,
+          "alarmTick": 744,
+          "verifiedTick": 1299,
+          "depth": {
+            "xM": 4.9999999999727995,
+            "zDownM": 1.168430481928618,
+            "gateM": -4.414499999993993e-05,
+            "flowLps": 0.0,
+            "occlusion": 0.9299999999999871,
+            "differentialM": 0.46668836818886333
+          },
+          "frame": {
+            "file": "B-rake-webots.png",
+            "sha256": "6c51fb33d7176f7009da14c2727c4c26c1b68e66c9a23e7c015b54eb04fad28e",
+            "sequence": 131,
+            "capturedAt": 1797684157.8272254,
+            "timeS": 33.568,
+            "xM": 4.999999999997453,
+            "zDownM": 1.1329925308718407,
+            "active": "B"
+          },
+          "binCount": 1,
+          "postOcclusion": 3.0097338883819645e-10,
+          "postDifferentialM": 1.5230946440455922e-10
+        },
+        "automaticFIFO": [
+          "B",
+          "D"
+        ],
+        "secondCamera": {
+          "file": "D-rake-webots.png",
+          "sha256": "171d9ba4980c3a506b22429ee3ba9b15c5ad75e7836aacf4fe27c542f3f7f0f8",
+          "sequence": 267,
+          "capturedAt": 1797684159.8559813,
+          "timeS": 68.384,
+          "xM": 10.999999999988214,
+          "zDownM": 1.183856892884688,
+          "active": "D"
+        },
+        "stuckAcknowledgedThenVerified": true,
+        "binCount": 4
+      },
+      "actuator": {
+        "stall": {
+          "tick": 3799,
+          "timeS": 121.568,
+          "gateM": -0.0009482193548672746,
+          "moisturePct": 23.96927999999997,
+          "demand": true,
+          "requestedLps": 0.0,
+          "deliveredLps": 0.0,
+          "headM": 0.62,
+          "availableLps": 17.0
+        },
+        "afterExplicitReset": {
+          "tick": 3819,
+          "timeS": 122.208,
+          "gateM": 0.05731079764348557,
+          "moisturePct": 23.976013150868937,
+          "demand": true,
+          "requestedLps": 13.8,
+          "deliveredLps": 1.3225568686958207,
+          "headM": 0.62,
+          "availableLps": 17.0
+        },
+        "failedProbeClosed": true,
+        "stallDetectionS": 2.56
+      },
+      "energy": {
+        "night": {
+          "batteryWh": 7.999964444444351,
+          "capacityWh": 80,
+          "sunRatio": 0,
+          "solarW": 0,
+          "loadW": 14,
+          "initialWh": 58,
+          "generatedWh": 2.4441600000000654,
+          "servedLoadWh": 1.1001600000000216,
+          "curtailedWh": 0.0,
+          "unservedLoadWh": 0.0,
+          "overrideNetWh": -51.34403555556449,
+          "balanceErrorWh": -8.79385453345094e-12,
+          "reserveWh": 8,
+          "restartWh": 13,
+          "lowPower": true
+        },
+        "solarRestart": {
+          "batteryWh": 13.000453333333311,
+          "capacityWh": 80,
+          "sunRatio": 1,
+          "solarW": 100,
+          "loadW": 14,
+          "initialWh": 58,
+          "generatedWh": 2.5028266666667354,
+          "servedLoadWh": 1.10837333333335,
+          "curtailedWh": 0.0,
+          "unservedLoadWh": 0.0,
+          "overrideNetWh": -46.39400000000884,
+          "balanceErrorWh": -8.764544645600836e-12,
+          "reserveWh": 8,
+          "restartWh": 13,
+          "lowPower": false
+        },
+        "full": {
+          "batteryWh": 80,
+          "capacityWh": 80,
+          "sunRatio": 1,
+          "solarW": 100,
+          "loadW": 14,
+          "initialWh": 58,
+          "generatedWh": 2.5446044444445155,
+          "servedLoadWh": 1.1142222222222355,
+          "curtailedWh": 0.03092888888879486,
+          "unservedLoadWh": 0.0,
+          "overrideNetWh": 20.600546666657856,
+          "balanceErrorWh": -8.668621376273222e-12,
+          "reserveWh": 8,
+          "restartWh": 13,
+          "lowPower": false
+        }
+      },
+      "estop": [
+        {
+          "phase": "travel",
+          "positionAtStop": [
+            0.44428677178747905,
+            2.735916202529412e-05
+          ],
+          "settledHold": [
+            0.8703975633606874,
+            0.0001773104592606722
+          ],
+          "heldAfterMoreTime": [
+            0.8703975628374159,
+            0.0003342703006557075
+          ],
+          "decelerationEnvelopeM": [
+            0.5024000000000001,
+            0.13762272727272729
+          ]
+        },
+        {
+          "phase": "rake",
+          "positionAtStop": [
+            4.9999999999727995,
+            1.168430481928618
+          ],
+          "settledHold": [
+            4.999999999979787,
+            1.1802757194905114
+          ],
+          "heldAfterMoreTime": [
+            4.999999999979787,
+            1.1802235894999922
+          ],
+          "decelerationEnvelopeM": [
+            0.5024000000000001,
+            0.13762272727272729
+          ]
+        }
+      ]
+    },
+    "checkedTicks": 5713,
+    "maxWaterResidualL": 5.229594535194337e-12,
+    "maxEnergyResidualWh": 8.903100479074055e-12
+  },
+  "browser": {
+    "runId": "20261219T123959Z-webots-cfac695b",
+    "resetRunId": "20261219T124124Z-webots-2401e603",
+    "log": "evidence/browser/browser.log"
+  }
+}

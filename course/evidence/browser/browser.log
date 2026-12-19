@@ -1,0 +1,19 @@
+PASS 1366x768 RTL, LTR clock, loaded Arabic font, 44px control and no overflow
+PASS 1920x1080 RTL, LTR clock, loaded Arabic font, 44px control and no overflow
+PASS 390x844 RTL, LTR clock, loaded Arabic font, 44px control and no overflow
+PASS English LTR and Arabic RTL switch on live telemetry
+PASS mobile touch selection and view change
+PASS shared selection, keyboard rotation, reset view and direct map selection
+PASS real clock pause/resume and 2x speed (1.96x measured)
+PASS live camera B: X=4.992 m · acafb354db0d42b9
+PASS live camera D: X=11.000 m · d39b9636e80b9030
+PASS low water preset, cutoff, zero delivery and recovery
+PASS approval dialog, defer, dispatch, disposal and verification
+PASS live input changes, measured manual opening, individual/all close and confirmed automatic
+PASS probe failure/recovery and battery protection/recovery
+PASS persistent jam stays isolated and supervised retry clears it
+PASS dashboard emergency stop and measured closure before recovery
+PASS zero browser console or page errors through live scenarios
+PASS camera outage, connection loss, safe hold and explicit recovery
+PASS atomic share validation, archived reset and persisted settings after reload
+PASS captured dashboard evidence in runs\course-browser

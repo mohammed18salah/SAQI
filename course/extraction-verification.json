@@ -1,0 +1,25 @@
+{
+  "archive": "SAQI-offline-course.zip",
+  "testedArchiveSha256": "7ab331dfc34ff5f757ddf6cc8fce9badd0df395edcc187b2bef775a349d81d80",
+  "extractedIn": "runs/Extracted Course Test 5b8746f5",
+  "launches": [
+    {
+      "runId": "20261219T125027Z-standalone-e148f488",
+      "engine": "standalone",
+      "tick": 7,
+      "camera": false
+    },
+    {
+      "runId": "20261219T125036Z-webots-d049c085",
+      "engine": "webots",
+      "tick": 14,
+      "camera": true
+    }
+  ],
+  "webotsLab": {
+    "runId": "20261219T125048Z-webots-lab-checks-a1122e36",
+    "ticks": 5713,
+    "maxWaterResidualL": 5.229594535194337e-12,
+    "maxEnergyResidualWh": 8.903100479074055e-12
+  }
+}

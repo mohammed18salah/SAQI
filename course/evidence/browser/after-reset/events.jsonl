@@ -1,0 +1,5 @@
+{"tick":0,"timeS":0.0,"category":"control","event":"demand_changed","plot":"A","demand":true}
+{"tick":0,"timeS":0.0,"category":"control","event":"demand_changed","plot":"B","demand":true}
+{"tick":0,"timeS":0.0,"category":"control","event":"started","cleaningMode":"automatic"}
+{"tick":162,"timeS":5.184,"category":"cleaning","event":"phase","phase":"held","plot":null}
+{"tick":162,"timeS":5.184,"category":"safety","event":"hold","reason":"operator_link_lost"}
