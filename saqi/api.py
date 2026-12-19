@@ -172,7 +172,7 @@ def start_server(bridge, port):
         "/app.js": ("application/javascript; charset=utf-8", "app.js"),
         "/locale.js": ("application/javascript; charset=utf-8", "locale.js"),
         "/style.css": ("text/css; charset=utf-8", "style.css"),
-        "/scene.js": ("application/javascript; charset=utf-8", "scene.js"),
+        "/scene.js": ("application/javascript; charset=utf-8", "station-scene.js"),
         "/saqi-ar.woff": ("font/woff", "saqi-ar.woff"),
         "/saqi-ar-bold.woff": ("font/woff", "saqi-ar-bold.woff"),
     }

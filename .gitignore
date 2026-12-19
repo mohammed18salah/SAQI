@@ -5,6 +5,7 @@ __pycache__/
 /worlds/.saqi.jpg
 /operator.settings.json
 /SAQI-offline-course.zip
+/saqi/ui/scene.js
 /.venv/
 /.pytest_cache/
 /.env
