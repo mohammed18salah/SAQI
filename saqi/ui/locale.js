@@ -166,7 +166,7 @@ function applyLanguage(next) {
     for (const [key, value] of entries) element.setAttribute(key,tr(value));
   }
   const button = document.getElementById("language");
-  button.textContent = say("EN","العربية");
+  button.textContent = say("EN","AR");
   button.setAttribute("aria-label",say("عرض الواجهة بالإنكليزية","Switch to Arabic"));
   try { localStorage.setItem("saqi.language",language); } catch {}
 }

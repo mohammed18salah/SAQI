@@ -1,10 +1,8 @@
-# SAQI | ساقي
+# SAQI
 
 SAQI is an offline robotics lab for a solar-powered irrigation station. Four orchard gates share a gravity-fed water channel. A rail-mounted cleaning robot isolates, clears and verifies a blocked screen. Operators use a bilingual Arabic and English dashboard with a 3D station view, an overhead schematic and the carriage camera.
 
-لوحة تشغيل عربية لمشروع روبوتات تعليمي. تراقب أربع بوابات ري، وتتحكّم بالعربة اللي تنظّف الشبكة بعد تأكيد الانسداد.
-
-![SAQI dashboard with the station render, gate controls and live Webots carriage camera](docs/screenshots/github/webots-dashboard.png)
+![SAQI dashboard in English with the station render, gate controls and live Webots carriage camera](docs/screenshots/github/webots-dashboard-en.png)
 
 ## Run it on Windows
 
@@ -19,26 +17,15 @@ Double-click the launcher and open the `Dashboard` address it prints. Both launc
 
 In the dashboard, select **Take control**, choose gate **B** and start **Automatic demonstration**. The controller starts a fresh archived run, waters B, introduces a simulated blockage and sends the cleaner after confirmation by the modeled screen sensors. The dashboard shows gate closure, collection, disposal and verification. Click **EN** to switch languages.
 
-<details>
-<summary>التشغيل السريع بالعراقي</summary>
-
-1. على ويندوز افتح **Start-Webots.cmd**. إذا تريد تجربة بدون Webots، افتح **Start-Independent.cmd**.
-2. من اللوحة اضغط **تولّي التحكم** واختَر البوابة **B**.
-3. اضغط **ابدأ العرض التلقائي**. تابع فتح البوابة وجريان المي، وبعدين راقب الذراع من الكاميرا من يروح ينظّف ويرجع للمحطة.
-
-</details>
-
 ## Inside Webots
 
 ![Overview captured by the verification camera in the Webots world](course/evidence/20261219T124231Z-webots-lab-checks-77c5ec4e/overview.png)
 
 *Overview from a camera inside the Webots world.*
 
-![Dashboard during collection at B with the Webots carriage camera and an isolated branch](docs/screenshots/github/webots-pickup.png)
+![Mounted Webots camera view during debris collection at gate B](course/evidence/20261219T124231Z-webots-lab-checks-77c5ec4e/B-rake-webots.png)
 
-*Browser dashboard during collection at B. The left pane contains frames from the mounted Webots camera. The right pane renders the station from the controller readings.*
-
-[Irrigation view](docs/screenshots/github/webots-irrigate.png) · [Overhead view](docs/screenshots/github/webots-overhead.png) · [Mobile layout](docs/screenshots/github/webots-mobile.png)
+*Frame from the mounted Webots camera during debris collection at gate B.*
 
 ## What the lab measures
 
