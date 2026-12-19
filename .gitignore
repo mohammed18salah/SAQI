@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/runs/
+/worlds/.saqi.wbproj
+/worlds/.saqi.jpg
+/operator.settings.json
+/SAQI-offline-course.zip
+/.venv/
+/.pytest_cache/
+/.env
+/.env.*
