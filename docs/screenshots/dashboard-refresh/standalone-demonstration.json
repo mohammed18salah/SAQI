@@ -1,0 +1,85 @@
+{
+  "runId": "20261219T134229Z-standalone-c659c255",
+  "engine": "standalone",
+  "maxXM": 5.2211712,
+  "maxDepthM": 1.18,
+  "binCount": 1,
+  "finalOcclusion": 8.31666422958595e-10,
+  "pickup": {
+    "timeS": 11.200000000000001,
+    "xM": 4.9999999999846985,
+    "zDownM": 1.18,
+    "aperturePct": 0.0,
+    "flowLps": 0.0
+  },
+  "phases": {
+    "irrigate": {
+      "timeS": 0.448,
+      "flowLps": 3.23456,
+      "aperturePct": 24.88123076923077,
+      "occlusion": 0.0,
+      "isolated": false,
+      "binCount": 0
+    },
+    "detect": {
+      "timeS": 3.136,
+      "flowLps": 0.7020000000000006,
+      "aperturePct": 90.00000023264107,
+      "occlusion": 0.2879210852143937,
+      "isolated": false,
+      "binCount": 0
+    },
+    "clean": {
+      "timeS": 4.704,
+      "flowLps": 0.0,
+      "aperturePct": 89.6849230769232,
+      "occlusion": 0.9326097202492877,
+      "isolated": true,
+      "binCount": 0
+    },
+    "complete": {
+      "timeS": 19.04,
+      "flowLps": 0.24576,
+      "aperturePct": 1.8904615384615384,
+      "occlusion": 8.31666422958595e-10,
+      "isolated": false,
+      "binCount": 1
+    }
+  },
+  "events": [
+    {
+      "sequence": 7,
+      "tick": 146,
+      "timeS": 4.672,
+      "category": "cleaning",
+      "event": "screen_latched",
+      "plot": "B",
+      "occlusion": 0.9319021859006692,
+      "deltaM": 0.5777793552584148
+    },
+    {
+      "sequence": 15,
+      "tick": 367,
+      "timeS": 11.744,
+      "category": "cleaning",
+      "event": "debris_attached",
+      "plot": "B"
+    },
+    {
+      "sequence": 19,
+      "tick": 551,
+      "timeS": 17.632,
+      "category": "cleaning",
+      "event": "debris_disposed",
+      "plot": "B"
+    },
+    {
+      "sequence": 21,
+      "tick": 591,
+      "timeS": 18.912,
+      "category": "cleaning",
+      "event": "screen_verified",
+      "plot": "B"
+    }
+  ]
+}
