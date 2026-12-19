@@ -236,12 +236,14 @@ on("reset", async event => {
 });
 
 for (const button of all("[data-dismiss]")) button.addEventListener("click", () => button.closest("dialog").close());
-$("approval").addEventListener("close", () => {
+$("approval").addEventListener("close", event => {
+  if (event.currentTarget.open) return;
   if (approvalPlot) dismissedJobs.add(approvalPlot);
   approvalPlot = null;
 });
 for (const [id, name] of [["approve","approve"],["defer","defer"]]) on(id, async event => {
-  if (await action(name, {plot:approvalPlot}, event.currentTarget, true)) $("approval").close();
+  const plot = approvalPlot;
+  if (plot && await action(name, {plot}, event.currentTarget, true) && approvalPlot === plot) $("approval").close();
 });
 
 function numericField(label, name, value, max) {
