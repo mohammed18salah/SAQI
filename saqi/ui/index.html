@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1718">
+  <title>ساقي | غرفة تشغيل الري</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/locale.js"></script>
+  <script defer src="/scene.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى مشهد المحطة</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 42 42" width="40" height="40" aria-hidden="true"><path fill="#80e4c7" d="M21 3C16 12 7 17 7 26a14 14 0 0 0 28 0C35 17 26 12 21 3Z"/><path d="M12 27c7 4 12-6 18-2m-16 7c6 2 11-4 14-2" fill="none" stroke="#123932" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span><strong>ساقي</strong><small>محطّة الري الشمسية</small></span>
+    </a>
+    <div class="run-meta"><span id="connection" class="status" role="status">جارٍ الاتصال</span><time id="clock" dir="ltr">00:00:00</time><button id="language" aria-label="عرض الواجهة بالإنكليزية">EN</button></div>
+    <div class="tools primary-tools">
+      <button id="lease" class="primary">تولّي التحكم</button>
+      <button id="pause" data-control>إيقاف مؤقت</button>
+      <label class="sr" for="speed">سرعة المحاكاة</label>
+      <select id="speed" dir="ltr" data-control><option value="0.5">0.5×</option><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+      <button id="stop" class="danger">إيقاف طارئ</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="shell">
+  <div class="intro"><h1>غرفة تشغيل الري</h1><span id="engine" class="mode-label">محطّة محلية</span></div>
+  <p id="hold-banner" class="notice danger-note" hidden></p>
+  <div class="main-grid">
+    <section class="panel stage" aria-labelledby="scene-title">
+      <div class="scene-head">
+        <h2 id="scene-title">مشهد المحطّة</h2>
+        <div class="segments" id="views" aria-label="طريقة العرض">
+          <button data-view="overview" aria-pressed="true">ثلاثي الأبعاد</button>
+          <button data-view="plan" aria-pressed="false">المسقط العلوي</button>
+          <button data-view="camera" aria-pressed="false">الكاميرا</button>
+        </div>
+        <button id="expand" aria-label="تكبير المشهد">تكبير</button>
+      </div>
+      <div id="monitors" class="monitors">
+        <div id="viewport" class="viewport">
+          <canvas id="world" tabindex="0" aria-label="مخطط محطة الري. استخدم الأسهم للتدوير والموجب والسالب للتقريب"></canvas>
+          <span id="view-source" class="canvas-label">رسم تفاعلي</span>
+          <div id="zoom-tools" class="canvas-tools" dir="ltr">
+            <button id="zoom-out" aria-label="إبعاد المشهد">−</button><button id="zoom-in" aria-label="تقريب المشهد">+</button>
+            <button id="turn-left" aria-label="دوّر المشهد يساراً">‹</button><button id="turn-right" aria-label="دوّر المشهد يميناً">›</button>
+            <button id="reset-view">إعادة المنظور</button>
+          </div>
+        </div>
+        <figure id="camera-view" class="camera-view" aria-label="كاميرا الذراع">
+          <div class="viewport camera-frame">
+            <img id="feed" alt="الصورة الفعلية من كاميرا عربة الروبوت في Webots" hidden>
+            <canvas id="robot-view" aria-hidden="true" hidden></canvas>
+            <p id="camera-empty">بانتظار صورة من الكاميرا</p>
+          </div>
+          <figcaption><span id="camera-source">كاميرا الذراع</span><bdi id="camera-time"></bdi></figcaption>
+          <div class="camera-telemetry"><b id="camera-phase"></b><bdi id="camera-position" dir="ltr"></bdi></div>
+        </figure>
+      </div>
+      <div class="scene-foot"><span id="view-detail">اسحب لتدوير المشهد أو اختر بوابة من الرسم.</span><bdi id="scene-flow"></bdi></div>
+      <div id="plots" class="plot-list" aria-label="اختيار البوابة"></div>
+      <div class="quick-actions" aria-label="أوامر البوابة المحددة">
+        <button id="quick-open" class="primary" data-control>افتح البوابة</button>
+        <button id="quick-close" data-control>أغلق البوابة</button>
+        <button id="quick-debris" class="simulation-action" data-control>أضف مخلفات</button>
+        <button id="quick-dispatch" data-control>إرسال الذراع</button>
+      </div>
+      <p id="quick-hint" class="hint"></p>
+      <p id="notice" class="notice command-feedback" role="status" hidden></p>
+    </section>
+    <aside class="side" aria-label="تشغيل المحطة">
+      <section class="panel operation live-alerts" aria-labelledby="alerts-title">
+        <div class="line"><h2 id="alerts-title">تنبيهات المحطة</h2><span id="alert-count" class="chip" hidden></span></div>
+        <ul id="live-alerts" class="jobs" aria-live="polite"></ul>
+        <p id="last-clean" class="hint" hidden></p>
+        <label class="line toggle alert-toggle"><span>التنظيف التلقائي</span><input id="auto-clean" type="checkbox" role="switch" data-control></label>
+      </section>
+      <section class="panel operation demo-panel" aria-labelledby="demo-title">
+        <div class="line"><h2 id="demo-title">عرض تلقائي للري والتنظيف</h2><span class="chip warn">محاكاة</span></div>
+        <button id="start-demo" class="simulation-action" data-control>ابدأ العرض التلقائي</button>
+        <button id="stop-demo" data-control hidden>أنهِ العرض وأغلق البوابات</button>
+        <p id="demo-status" class="hint" role="status"></p>
+      </section>
+      <section class="panel summary">
+        <h2>الماء والطاقة</h2>
+        <div class="gauge"><div><h3>خزين القناة</h3><span id="water-state" class="chip">—</span></div>
+          <div><bdi id="storage" class="reading">—</bdi><bdi id="water-pct">—</bdi></div>
+          <meter id="water-meter" min="0" max="100" value="0" aria-label="نسبة خزين القناة"></meter><p id="water-meta"></p></div>
+        <div class="gauge battery"><div><h3>شحن البطارية</h3><span id="power-state" class="chip">—</span></div>
+          <div><bdi id="battery" class="reading">—</bdi><bdi id="power-pct">—</bdi></div>
+          <meter id="power-meter" min="0" max="100" value="0" aria-label="نسبة شحن البطارية"></meter><p id="power-meta"></p></div>
+      </section>
+      <section class="panel operation">
+        <div class="line"><h2>تشغيل المحطّة</h2><button id="settings-open" aria-haspopup="dialog">الإعدادات</button></div>
+        <div id="tabs" class="segments" aria-label="أقسام التشغيل">
+          <button data-tab="gate" aria-pressed="true">البوابات</button><button data-tab="robot" aria-pressed="false">الروبوت</button><button data-tab="sim" aria-pressed="false">المحاكاة</button>
+        </div>
+        <div id="gate-panel" class="operation-body">
+          <div class="line"><span>نظام الري</span><div class="segments"><button id="auto" data-control>تلقائي</button><button id="manual" data-control>يدوي</button></div></div>
+          <form id="gate-form">
+            <label for="opening">الفتح المطلوب للبوابة المحددة</label>
+            <div class="form-line"><input id="opening" required type="number" min="0" max="100" step="any" dir="ltr" value="0" aria-describedby="gate-hint" data-control><span dir="ltr">%</span><button id="position-gate" data-control>حرّك البوابة</button></div>
+          </form>
+          <p id="gate-hint" class="hint">اختر الوضع اليدوي لتغيير الفتح.</p>
+          <div class="tools"><button id="close-gate" data-control>أغلق المحددة</button><button id="clear-override" data-control>ألغِ تجاوز البوابة</button><button id="close-all" data-control>أغلق الكل</button></div>
+        </div>
+        <div id="robot-panel" class="operation-body" hidden>
+          <p id="robot-queue" class="hint"></p>
+          <div class="tools"><button id="inspect" data-control>معاينة</button><button id="home" data-control>عودة للمحطة</button><button id="dispatch" class="primary" data-control>إرسال الروبوت</button><button id="retry" data-control>إعادة المحاولة</button><button id="cancel-job" data-control>إلغاء المهمة</button><button id="resume" data-control>استئناف آمن</button></div>
+          <p id="robot-hint" class="hint"></p>
+        </div>
+        <div id="sim-panel" class="operation-body" hidden>
+          <p class="hint simulation-note">أوامر تعليمية تغيّر مدخلات النموذج.</p>
+          <label for="scenario">سيناريو جاهز</label>
+          <div class="form-line"><select id="scenario"><option value="normal">استعادة الماء والطاقة</option><option value="low_water">انخفاض الخزين</option><option value="low_battery">انخفاض الشحن</option><option value="double_blockage">انسداد البوابتين B وD</option></select><button id="preset" data-control>تشغيل</button></div>
+          <div class="tools"><button id="injections-open" aria-haspopup="dialog">مدخلات المحاكاة</button><button id="reset" data-control>بدء تشغيل جديد</button></div>
+        </div>
+        <p id="control-hint" class="hint authority">تولَّ التحكم من أعلى الصفحة لإرسال الأوامر.</p>
+      </section>
+    <section class="panel section" aria-labelledby="detail-title">
+      <div class="line"><h2 id="detail-title">قراءات البوابة</h2><label class="small-label">البستان <select id="plot-select"></select></label></div>
+      <dl id="readings" class="readings"></dl>
+    </section>
+    <section class="panel section" aria-labelledby="robot-title">
+      <div class="line"><h2 id="robot-title">عربة التنظيف</h2><button id="show-camera">عرض الكاميرا</button></div>
+      <div class="line phase"><b id="robot-phase">بانتظار البيانات</b><bdi id="robot-pos"></bdi></div>
+      <p id="robot-target" class="hint"></p>
+      <progress id="robot-progress" max="100" value="0" aria-label="تقدّم المرحلة الحالية" hidden></progress>
+      <p id="robot-job" class="hint"></p>
+      <ul id="jobs" class="jobs"></ul>
+    </section>
+  <section class="panel section events-panel" aria-labelledby="events-title">
+    <div class="line"><h2 id="events-title">سجل الأحداث</h2>
+      <div class="tools"><a href="/api/v1/export.csv" download>القياسات <bdi>CSV</bdi></a><a href="/api/v1/export.json" download>القراءات والإعدادات <bdi>JSON</bdi></a><a href="/api/v1/export.events.jsonl" download>كل الأحداث <bdi>JSONL</bdi></a></div>
+    </div>
+    <ol id="events" class="events"><li>بانتظار سجل التشغيل</li></ol>
+  </section>
+    </aside>
+  </div>
+</main>
+<dialog id="settings" aria-labelledby="settings-title">
+  <form id="settings-form" class="dialog-body">
+    <div class="line"><h2 id="settings-title">ضبط الري والحماية</h2><button type="button" data-dismiss>إغلاق</button></div>
+    <p class="hint">حدّا الرطوبة مستقلان لكل بستان. الحصص أوزان للتوزيع ويجب أن يكون مجموعها <bdi>100%</bdi>.</p>
+    <div id="plot-settings" class="plot-settings"></div>
+    <p id="share-total" class="total" aria-live="polite"></p>
+    <details><summary>حدود المصدر والبطارية</summary><div id="resource-settings" class="fields"></div></details>
+    <p id="settings-error" class="refusal" role="alert"></p>
+    <div class="tools"><button class="primary" id="save-settings" data-control>تطبيق وحفظ</button><button type="button" id="defaults" data-control>استعادة الإعدادات الأصلية</button></div>
+  </form>
+</dialog>
+<dialog id="injections" aria-labelledby="injections-title">
+  <div class="dialog-body">
+    <div class="line"><h2 id="injections-title">مدخلات المحاكاة</h2><button data-dismiss>إغلاق</button></div>
+    <p id="injection-target" class="hint"></p>
+    <form id="inputs-form">
+      <div id="simulation-inputs" class="fields"></div>
+      <button class="primary" data-control>تطبيق المدخلات</button>
+    </form>
+    <div class="tools fault-actions"><button id="block" data-control>حقن شوائب</button><button id="jam" data-control>انسداد مستمر</button><button id="clear-debris" data-control>إزالة الشوائب المحقونة</button><button id="probe" data-control>تعطيل حساس الرطوبة</button></div>
+    <p class="hint">إزالة الشوائب المحقونة لا ترفع العزل. يلزم أن ينهي الروبوت فحص الشبكة.</p>
+  </div>
+</dialog>
+<dialog id="approval" class="approval" aria-labelledby="approval-title">
+  <div class="dialog-body">
+    <div class="line"><span class="chip warn">تحتاج موافقة المشغّل</span><button data-dismiss aria-label="أغلق التنبيه">إغلاق</button></div>
+    <h2 id="approval-title">انسداد مؤكد</h2><p id="approval-evidence"></p>
+    <p class="hint">عُزل الفرع لحماية القناة وأُعيد توزيع الماء. يبقى معزولاً حتى ينجح فحص الشبكة بعد التنظيف.</p>
+    <figure class="approval-feed"><img id="approval-image" alt="آخر صورة فعلية متاحة من عربة الروبوت" hidden><canvas id="approval-canvas" aria-label="منظور الروبوت المرسوم" hidden></canvas><figcaption id="approval-source">بانتظار الكاميرا</figcaption></figure>
+    <p id="approval-error" class="refusal" role="alert"></p>
+    <div class="tools"><button id="approve" class="primary" data-control>إرسال الروبوت</button><button id="defer" data-control>لاحقاً</button></div>
+  </div>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirm-title">
+  <form method="dialog" class="dialog-body">
+    <h2 id="confirm-title"></h2><p id="confirm-text" class="hint"></p>
+    <div class="tools"><button value="confirm" class="primary">تأكيد</button><button value="cancel" autofocus>إلغاء</button></div>
+  </form>
+</dialog>
+</body>
+</html>
