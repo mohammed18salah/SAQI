@@ -1,0 +1,25 @@
+{
+  "planVersion": 1,
+  "checks": {
+    "initial": {"storageL":550,"sourceInflowLps":9,"sunRatio":0.72,"initialChargeWh":58,"moisturePct":{"A":25,"B":78,"C":78,"D":78}},
+    "shares": {"A":35,"B":30,"C":20,"D":15},
+    "ratioTestOutletLps": 17,
+    "approvalDelayTicks": 94,
+    "waterToleranceL": 0.000001,
+    "energyToleranceWh": 0.00000001
+  },
+  "comparison": {
+    "durationTicks": 1875,
+    "dirtTick": 250,
+    "dirtPlot": "B",
+    "occlusion": 0.93,
+    "approvalDelayTicks": 125,
+    "manualOpeningPct": 60,
+    "shares": {"A":35,"B":30,"C":20,"D":15},
+    "targetBasis": "configured daily volume minus simulated delivery at 60 s, floored at zero",
+    "conditions": {
+      "mixed": {"storageL":550,"sourceInflowLps":9,"sunRatio":0.72,"initialChargeWh":58,"moisturePct":{"A":25,"B":29,"C":45,"D":78}},
+      "limited": {"storageL":350,"sourceInflowLps":5,"sunRatio":0.28,"initialChargeWh":29,"moisturePct":{"A":22,"B":28,"C":25,"D":36}}
+    }
+  }
+}
