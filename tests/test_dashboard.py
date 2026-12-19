@@ -220,7 +220,7 @@ def check_dashboard(url, browser, output):
     click("#probe")
     until(lambda s:not s["plots"][2]["probeOk"] and s["plots"][2]["isolated"],"probe failure")
     click("#injections-open")
-    click("#probe")
+    click("#probe-restore")
     until(lambda s:s["plots"][2]["probeOk"],"probe recovery")
     page.locator("#scenario").select_option("low_battery")
     click("#preset")

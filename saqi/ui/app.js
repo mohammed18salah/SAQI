@@ -363,9 +363,11 @@ for (const [id, occlusion, persistent] of [["block",.93,false],["jam",.93,true],
     if (await action("inject_debris", {plot:selected, occlusion, persistent}, event.currentTarget)) $("injections").close();
   });
 }
-on("probe", async event => {
-  if (await action("inject_probe", {plot:selected, failed:currentPlot().probeOk}, event.currentTarget)) $("injections").close();
-});
+for (const [id, failed] of [["probe",true],["probe-restore",false]]) {
+  on(id, async event => {
+    if (await action("inject_probe", {plot:selected, failed}, event.currentTarget)) $("injections").close();
+  });
+}
 
 function currentPlot() { return state?.plots.find(p => p.id === selected); }
 function selectPlot(id) {
@@ -649,7 +651,8 @@ function updateControls() {
     : busy ? "الحركة اليدوية متاحة بعد انتهاء المهمة الحالية." : "المعاينة تنتقل والمشط مرفوع. التنظيف يتطلب عزل الفرع.");
   text("pause", state.transport.paused ? "تشغيل" : "إيقاف مؤقت");
   if (document.activeElement !== $("speed")) $("speed").value = String(state.transport.speed);
-  text("probe", plot?.probeOk ? "تعطيل حساس الرطوبة" : "استعادة حساس الرطوبة");
+  $("probe").disabled = !local || !plot?.probeOk;
+  $("probe-restore").disabled = !local || plot?.probeOk !== false;
   if ($("settings").open) updateTotal();
   for (const button of all("#live-alerts [data-ack]")) button.disabled = !allowed;
 }
