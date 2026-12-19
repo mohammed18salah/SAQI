@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SAQI installation configuration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schemaVersion", "identity", "units", "clock", "server", "source", "power", "motion", "cleaning", "camera", "plots"],
+  "properties": {
+    "$schema": {"const": "./saqi.schema.json"},
+    "schemaVersion": {"const": 1},
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["project", "robot", "controller", "camera", "overviewCamera"],
+      "properties": {
+        "project": {"$ref": "#/$defs/text"}, "robot": {"$ref": "#/$defs/text"},
+        "controller": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"},
+        "camera": {"$ref": "#/$defs/text"}, "overviewCamera": {"$ref": "#/$defs/text"}
+      }
+    },
+    "units": {
+      "const": {"time": "s", "position": "m", "positiveRakeZ": "down", "volume": "L", "flow": "L/s", "energy": "Wh", "power": "W", "moisture": "%"}
+    },
+    "clock": {
+      "type": "object", "additionalProperties": false, "required": ["stepMs", "dayS"],
+      "properties": {
+        "stepMs": {"type": "integer", "minimum": 1, "maximum": 100},
+        "dayS": {"type": "integer", "minimum": 1}
+      }
+    },
+    "server": {
+      "type": "object", "additionalProperties": false,
+      "required": ["port", "commandTtlS", "leaseS", "snapshotHz", "cameraHz"],
+      "properties": {
+        "port": {"type": "integer", "minimum": 1, "maximum": 65535},
+        "commandTtlS": {"$ref": "#/$defs/positive"}, "leaseS": {"$ref": "#/$defs/positive"},
+        "snapshotHz": {"$ref": "#/$defs/positive"}, "cameraHz": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["capacityL", "initialL", "inflowLps", "maxInflowLps", "fullHeadM", "headerMaxLps", "cutoffL", "warnL", "recoverL"],
+      "properties": {
+        "capacityL": {"$ref": "#/$defs/positive"}, "initialL": {"$ref": "#/$defs/nonnegative"},
+        "inflowLps": {"$ref": "#/$defs/nonnegative"}, "maxInflowLps": {"$ref": "#/$defs/positive"},
+        "fullHeadM": {"$ref": "#/$defs/positive"}, "headerMaxLps": {"$ref": "#/$defs/positive"},
+        "cutoffL": {"$ref": "#/$defs/nonnegative"}, "warnL": {"$ref": "#/$defs/positive"},
+        "recoverL": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "power": {
+      "type": "object", "additionalProperties": false,
+      "required": ["capacityWh", "initialWh", "solarRatedW", "sunRatio", "reserveWh", "restartWh", "idleW", "gateW", "xW", "zW"],
+      "properties": {
+        "capacityWh": {"$ref": "#/$defs/positive"}, "initialWh": {"$ref": "#/$defs/nonnegative"},
+        "solarRatedW": {"$ref": "#/$defs/nonnegative"}, "sunRatio": {"$ref": "#/$defs/ratio"},
+        "reserveWh": {"$ref": "#/$defs/positive"}, "restartWh": {"$ref": "#/$defs/positive"},
+        "idleW": {"$ref": "#/$defs/nonnegative"}, "gateW": {"$ref": "#/$defs/nonnegative"},
+        "xW": {"$ref": "#/$defs/nonnegative"}, "zW": {"$ref": "#/$defs/nonnegative"}
+      }
+    },
+    "motion": {
+      "type": "object", "additionalProperties": false,
+      "required": ["homeX", "maxX", "maxZ", "gateStrokeM", "xMps", "zMps", "gateMps", "xAccelMps2", "zAccelMps2", "gateAccelMps2", "xForceN", "zForceN", "gateForceN", "positionKpPerS", "flowKp", "xToleranceM", "zToleranceM", "gateClosedM", "gateSeatOvertravelM", "gateStallS", "phaseTimeoutS"],
+      "properties": {
+        "homeX": {"const": 0}, "maxX": {"$ref": "#/$defs/positive"}, "maxZ": {"$ref": "#/$defs/positive"},
+        "gateStrokeM": {"$ref": "#/$defs/positive"}, "xMps": {"$ref": "#/$defs/positive"},
+        "zMps": {"$ref": "#/$defs/positive"}, "gateMps": {"$ref": "#/$defs/positive"},
+        "xAccelMps2": {"$ref": "#/$defs/positive"}, "zAccelMps2": {"$ref": "#/$defs/positive"},
+        "gateAccelMps2": {"$ref": "#/$defs/positive"}, "xForceN": {"$ref": "#/$defs/positive"},
+        "zForceN": {"$ref": "#/$defs/positive"}, "gateForceN": {"$ref": "#/$defs/positive"},
+        "positionKpPerS": {"$ref": "#/$defs/positive"}, "flowKp": {"$ref": "#/$defs/nonnegative"},
+        "xToleranceM": {"$ref": "#/$defs/positive"}, "zToleranceM": {"$ref": "#/$defs/positive"},
+        "gateClosedM": {"$ref": "#/$defs/positive"}, "gateSeatOvertravelM": {"$ref": "#/$defs/positive"},
+        "gateStallS": {"$ref": "#/$defs/positive"},
+        "phaseTimeoutS": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "cleaning": {
+      "type": "object", "additionalProperties": false,
+      "required": ["defaultMode", "sensorTauS", "minHeadM", "blockedOcclusion", "blockedDeltaM", "clearOcclusion", "clearDeltaM", "blockedS", "goodS", "verifyTimeoutS", "quietLps", "quietS", "rakeS", "unloadS"],
+      "properties": {
+        "defaultMode": {"enum": ["automatic", "approval"]},
+        "sensorTauS": {"$ref": "#/$defs/positive"}, "minHeadM": {"$ref": "#/$defs/positive"},
+        "blockedOcclusion": {"$ref": "#/$defs/ratio"}, "blockedDeltaM": {"$ref": "#/$defs/positive"},
+        "clearOcclusion": {"$ref": "#/$defs/ratio"}, "clearDeltaM": {"$ref": "#/$defs/nonnegative"},
+        "blockedS": {"$ref": "#/$defs/positive"}, "goodS": {"$ref": "#/$defs/positive"},
+        "verifyTimeoutS": {"$ref": "#/$defs/positive"}, "quietLps": {"$ref": "#/$defs/nonnegative"},
+        "quietS": {"$ref": "#/$defs/positive"}, "rakeS": {"$ref": "#/$defs/positive"},
+        "unloadS": {"$ref": "#/$defs/positive"}
+      }
+    },
+    "camera": {
+      "type": "object", "additionalProperties": false, "required": ["width", "height", "fovRad", "overviewWidth", "overviewHeight"],
+      "properties": {
+        "width": {"type": "integer", "minimum": 1, "maximum": 1280},
+        "height": {"type": "integer", "minimum": 1, "maximum": 720},
+        "fovRad": {"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 3.141593},
+        "overviewWidth": {"type": "integer", "minimum": 1, "maximum": 1280},
+        "overviewHeight": {"type": "integer", "minimum": 1, "maximum": 720}
+      }
+    },
+    "plots": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "crop", "xM", "startPct", "stopPct", "initialPct", "sharePct", "limitPct", "targetL", "capacityLps", "uptakePctPerL", "dryPctPerS"],
+        "properties": {
+          "id": {"enum": ["A", "B", "C", "D"]}, "crop": {"$ref": "#/$defs/text"},
+          "xM": {"$ref": "#/$defs/positive"},
+          "startPct": {"$ref": "#/$defs/percent"}, "stopPct": {"$ref": "#/$defs/percent"},
+          "initialPct": {"$ref": "#/$defs/percent"}, "sharePct": {"$ref": "#/$defs/percent"},
+          "limitPct": {"$ref": "#/$defs/percent"}, "targetL": {"$ref": "#/$defs/nonnegative"},
+          "capacityLps": {"$ref": "#/$defs/nonnegative"}, "uptakePctPerL": {"$ref": "#/$defs/nonnegative"},
+          "dryPctPerS": {"$ref": "#/$defs/nonnegative"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[A-Za-z0-9 _-]+$"},
+    "positive": {"type": "number", "exclusiveMinimum": 0},
+    "nonnegative": {"type": "number", "minimum": 0},
+    "ratio": {"type": "number", "minimum": 0, "maximum": 1},
+    "percent": {"type": "number", "minimum": 0, "maximum": 100}
+  }
+}
